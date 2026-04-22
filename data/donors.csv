@@ -1,0 +1,61 @@
+donor_id,first_name,last_name,donor_type,city,state,first_gift_date,last_gift_date,lifetime_giving_usd,gave_last_year_usd,gave_this_year_usd
+D0001,Harper,Alvarez,Individual,Fort Worth,TX,2023-09-25,2023-11-26,91,23,38
+D0002,Blake,Chen,Individual,San Antonio,TX,2021-06-21,2022-10-23,672,73,88
+D0003,Nadia,Ito,Recurring,Austin,TX,2022-10-10,2023-02-21,4499,684,0
+D0004,Finley,Martin,Individual,Dallas,TX,2023-03-31,2023-07-19,3480,1016,1233
+D0005,Luca,Jensen,Recurring,Waco,TX,2019-11-23,2020-08-17,481,34,44
+D0006,Gale,Martin,Individual,Fort Worth,TX,2019-10-20,2021-08-03,995,160,87
+D0007,Kai,Rivera,Individual,San Antonio,TX,2022-08-21,2022-11-16,603,197,214
+D0008,Quinn,Bennett,Individual,El Paso,TX,2024-08-06,2025-10-15,381,126,268
+D0009,Farouk,Espinoza,Individual,Fort Worth,TX,2023-06-24,2024-07-28,223,28,38
+D0010,Quinn,Espinoza,Individual,Arlington,TX,2023-04-13,2025-01-12,92,26,11
+D0011,Farouk,Quinn,Foundation,Fort Worth,TX,2020-04-01,2021-02-25,2461,519,390
+D0012,Diego,Flores,Individual,Plano,TX,2022-05-07,2024-03-21,272,28,90
+D0013,Imani,Tanaka,Individual,San Antonio,TX,2022-08-20,2024-02-01,500,168,560
+D0014,Blake,Davis,Recurring,El Paso,TX,2024-06-13,2024-09-21,1423,173,178
+D0015,Keiko,Yamamoto,Individual,Houston,TX,2021-04-03,2022-03-18,174,40,134
+D0016,Beatriz,Valenzuela,Individual,El Paso,TX,2019-03-28,2020-12-19,2630,327,0
+D0017,Luca,Hassan,Individual,Waco,TX,2020-06-25,2022-03-01,177,36,24
+D0018,Mei,Patel,Recurring,San Antonio,TX,2023-08-11,2024-12-31,610,47,53
+D0019,Dana,Valenzuela,Individual,Dallas,TX,2024-01-12,2024-07-03,503,155,78
+D0020,Diego,Flores,Individual,Fort Worth,TX,2019-03-02,2019-07-05,306,65,0
+D0021,Reese,Flores,Individual,Lubbock,TX,2019-01-09,2020-03-13,512,164,0
+D0022,Sage,Zielinski,Individual,Plano,TX,2020-09-26,2021-05-08,25,8,10
+D0023,Uri,Gupta,Foundation,Austin,TX,2024-05-06,2025-11-01,1068,153,0
+D0024,Jamal,Flores,Foundation,Austin,TX,2020-05-06,2022-01-09,251,57,62
+D0025,Reese,Singh,Individual,Waco,TX,2021-04-16,2023-04-01,980,220,201
+D0026,Wren,Hassan,Individual,Fort Worth,TX,2019-02-08,2020-06-21,93,17,57
+D0027,Priya,Singh,Individual,Dallas,TX,2021-09-27,2022-11-09,767,68,29
+D0028,Uri,Flores,Recurring,Plano,TX,2022-05-11,2024-04-19,747,257,311
+D0029,Gale,Espinoza,Individual,Fort Worth,TX,2021-12-17,2023-06-17,269,30,23
+D0030,Hiro,Ito,Individual,Austin,TX,2021-12-08,2022-06-21,2936,185,87
+D0031,Elena,Rivera,Foundation,Lubbock,TX,2020-06-06,2020-08-17,1118,251,0
+D0032,Vega,Larsen,Individual,Austin,TX,2023-07-23,2025-05-18,320,25,33
+D0033,Jordan,Hassan,Recurring,Houston,TX,2019-06-08,2020-10-31,1480,423,0
+D0034,Quinn,Gupta,Individual,Plano,TX,2021-03-02,2022-05-14,110,13,0
+D0035,Xi,Ito,Recurring,Dallas,TX,2019-04-24,2019-09-19,207,35,90
+D0036,Sage,Flores,Individual,Waco,TX,2021-02-17,2021-12-04,170,30,51
+D0037,Cameron,Washington,Individual,Lubbock,TX,2021-03-18,2022-04-24,807,206,612
+D0038,Diego,Chen,Foundation,El Paso,TX,2023-07-31,2024-07-29,65,17,9
+D0039,Beatriz,Washington,Foundation,Fort Worth,TX,2022-05-17,2023-08-05,197,65,88
+D0040,Luca,Alvarez,Individual,Fort Worth,TX,2021-05-25,2022-11-29,51,11,7
+D0041,Gabriela,Zielinski,Corporate,Houston,TX,2021-08-20,2023-08-08,132,31,26
+D0042,Vega,Hassan,Individual,San Antonio,TX,2021-03-07,2022-05-04,486,34,25
+D0043,Hiro,Martin,Individual,San Antonio,TX,2024-10-22,2026-03-11,5216,427,212
+D0044,Dana,Rivera,Recurring,San Antonio,TX,2022-07-23,2023-11-18,291,55,38
+D0045,Priya,Xu,Individual,Arlington,TX,2021-11-27,2022-09-06,2643,843,1003
+D0046,Taylor,Yamamoto,Individual,Arlington,TX,2022-08-02,2024-03-07,924,67,36
+D0047,Finley,Espinoza,Individual,Houston,TX,2024-03-23,2025-06-21,512,58,33
+D0048,Dana,Gupta,Individual,Lubbock,TX,2023-04-08,2024-09-07,4174,1079,3270
+D0049,Avery,Larsen,Recurring,Fort Worth,TX,2021-06-22,2022-12-03,97,29,23
+D0050,Quinn,Ito,Individual,Lubbock,TX,2024-03-29,2024-09-05,174,44,21
+D0051,Priya,Rivera,Individual,Austin,TX,2021-01-14,2021-04-05,1112,83,72
+D0052,Sage,Martin,Individual,El Paso,TX,2023-09-23,2024-07-07,584,183,168
+D0053,Finley,Patel,Corporate,Austin,TX,2021-10-09,2022-05-31,296,84,109
+D0054,Blake,Tanaka,Individual,Houston,TX,2023-02-19,2023-09-08,78,17,13
+D0055,Omar,Tanaka,Recurring,Dallas,TX,2019-11-08,2021-08-05,221,74,58
+D0056,Reese,Davis,Recurring,Fort Worth,TX,2024-12-22,2026-04-04,3975,1148,1166
+D0057,Zara,Chen,Corporate,Arlington,TX,2023-01-23,2024-12-03,90,26,0
+D0058,Farouk,Washington,Individual,Houston,TX,2024-06-03,2025-10-22,185,45,61
+D0059,Diego,Xu,Individual,Waco,TX,2024-03-18,2025-11-21,426,140,90
+D0060,Priya,Valenzuela,Individual,Lubbock,TX,2022-02-05,2023-09-27,310,89,78

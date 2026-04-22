@@ -1,0 +1,22 @@
+# Replit configuration for: Your Nonprofit's Data Agent
+# Tells Replit how to run the project when the user clicks "Run".
+
+run = "python agent.py"
+entrypoint = "agent.py"
+modules = ["python-3.11"]
+
+hidden = [".pythonlibs", "venv", "__pycache__"]
+
+[nix]
+channel = "stable-24_05"
+
+[env]
+PYTHONUNBUFFERED = "1"
+
+[deployment]
+run = ["python", "agent.py"]
+deploymentTarget = "cloudrun"
+
+[[ports]]
+localPort = 8000
+externalPort = 80

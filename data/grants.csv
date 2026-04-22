@@ -1,0 +1,25 @@
+grant_id,funder,program,status,amount_usd,start_date,end_date,report_due_date
+G001,Meadow Foundation,After-School STEM,Awarded,12420,2025-12-08,2027-10-06,2027-11-05
+G002,United Way Local,Workforce Development,Closed,4646,2025-02-18,2026-04-23,2026-05-23
+G003,Public Health Initiative,Housing Stability,Declined,8493,2024-12-18,2026-08-25,2026-09-24
+G004,Corporate Giving — Austin Energy,Food Security,Awarded,20528,2024-09-14,2025-11-04,2025-12-04
+G005,Rivertown Community Trust,Housing Stability,Awarded,4413,2025-12-07,2026-12-11,2027-01-10
+G006,Harper Family Foundation,Mental Health Access,Reporting Due,12227,2025-06-21,2026-10-03,2026-11-02
+G007,Rivertown Community Trust,Senior Services,Awarded,8166,2024-11-05,2025-05-18,2025-06-17
+G008,Corporate Giving — Austin Energy,Mental Health Access,Awarded,31605,2024-04-15,2024-10-24,2024-11-23
+G009,Corporate Giving — HEB,Food Security,Pending,12710,2024-02-22,2025-05-05,2025-06-04
+G010,United Way Local,Youth Literacy,Closed,3567,2025-08-13,2026-04-04,2026-05-04
+G011,Southwest Education Fund,Mental Health Access,Closed,15357,2024-09-11,2025-07-09,2025-08-08
+G012,Corporate Giving — Austin Energy,Senior Services,Pending,29273,2024-08-19,2026-08-04,2026-09-03
+G013,Fidelity Charitable DAF,Workforce Development,Pending,6245,2025-03-15,2026-07-20,2026-08-19
+G014,Corporate Giving — HEB,After-School STEM,Awarded,25623,2024-07-31,2025-08-31,2025-09-30
+G015,Public Health Initiative,Housing Stability,Awarded,7038,2024-03-17,2025-02-20,2025-03-22
+G016,Meadow Foundation,Workforce Development,Pending,23192,2024-02-03,2025-03-26,2025-04-25
+G017,Public Health Initiative,Housing Stability,Awarded,23719,2025-12-04,2027-01-27,2027-02-26
+G018,Public Health Initiative,Senior Services,Closed,23620,2024-07-21,2026-03-28,2026-04-27
+G019,Rivertown Community Trust,After-School STEM,Awarded,160939,2024-05-25,2025-02-02,2025-03-04
+G020,Meadow Foundation,Mental Health Access,Closed,4091,2025-08-05,2026-11-23,2026-12-23
+G021,United Way Local,Youth Literacy,Pending,35248,2024-10-05,2026-08-28,2026-09-27
+G022,Corporate Giving — Austin Energy,Workforce Development,Pending,11443,2024-09-13,2025-04-07,2025-05-07
+G023,Rivertown Community Trust,Mental Health Access,Reporting Due,45300,2024-01-22,2025-04-21,2025-05-21
+G024,Corporate Giving — HEB,Youth Literacy,Closed,28205,2025-10-29,2027-07-23,2027-08-22

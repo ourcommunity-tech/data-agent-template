@@ -1,0 +1,8 @@
+program_id,program,fiscal_year,budgeted_usd,actual_spent_ytd_usd,variance_usd,pct_of_budget_spent
+P01,Youth Literacy,2025,100000,92804,-7196,92.8
+P02,Mental Health Access,2025,150000,155614,5614,103.7
+P03,Food Security,2025,125000,158336,33336,126.7
+P04,Workforce Development,2025,125000,124952,-48,100.0
+P05,After-School STEM,2025,100000,98805,-1195,98.8
+P06,Housing Stability,2025,50000,60941,10941,121.9
+P07,Senior Services,2025,100000,102700,2700,102.7
